@@ -1,2 +1,2 @@
 # bhss-maidanpora-lolab-
-Official website for school Bhss Maidanpora Lolab 
+Official website for the best school school Bhss Maidanpora Lolab 
